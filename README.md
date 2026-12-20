@@ -2,6 +2,10 @@
 
 A partially-still-in-progress-featured TypeScript client for interacting with the Etherscan API. This library provides easy access to transaction details, token transfers, gas tracking, and more.
 
+## **Learn from this project**
+
+Teaches API client design, pagination, rate limiting, typed responses, BigInt money maths and testing with mocks, using this library's real code and its gaps. 14 flashcards in [docs/LEARNING.md](docs/LEARNING.md).
+
 ---
 
 ## **Current Features**
